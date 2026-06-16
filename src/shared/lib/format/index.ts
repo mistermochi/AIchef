@@ -6,3 +6,5 @@
  */
 export const fmtCurrency = (num: number) =>
   new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(num);
+
+export const formatQty = (num: number) => Number(num.toFixed(2));
