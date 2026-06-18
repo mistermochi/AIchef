@@ -26,7 +26,7 @@ ChefAI strictly follows a separation of concerns between UI and Logic.
 
 ## 4. UI Development
 
-- Use the atomic UI system in `components/UI.tsx`.
+- Use the atomic UI system in `src/shared/ui/index.tsx`.
 - Follow the Tailwind CSS naming conventions.
 - Support Dark Mode using the `dark:` prefix.
 - Use `useHaptics` for button clicks and significant UI actions.
