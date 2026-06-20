@@ -26,4 +26,3 @@ export const compressImage = (base64Str: string): Promise<string> => {
   });
 };
 
-export const formatQty = (num: number) => Number(num.toFixed(2));
