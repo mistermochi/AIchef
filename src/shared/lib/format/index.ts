@@ -6,3 +6,10 @@
  */
 export const fmtCurrency = (num: number) =>
   new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(num);
+
+/**
+ * Formats a number to a maximum of 2 decimal places, removing trailing zeros.
+ * @param {number} num - The number to format.
+ * @returns {number} Formatted number.
+ */
+export const formatQty = (num: number) => Number(num.toFixed(2));
