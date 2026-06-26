@@ -1,7 +1,6 @@
 import React from 'react';
 import { Save } from 'lucide-react';
-import { PageLayout, ViewHeader } from '../../../shared/ui';
-import { Button } from "@/shared/ui/button";
+import { PageLayout, ViewHeader, Button } from '@/shared/ui';
 import { useAuthContext } from '../../../entities/user/model/AuthContext';
 import { AuthForm } from '../../../features/auth-form/ui/AuthForm';
 import { HouseholdManagement } from '../../../features/household-management/ui/HouseholdManagement';
