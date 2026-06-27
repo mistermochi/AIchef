@@ -5,7 +5,7 @@ import {
   Dialog,
   DialogContent,
   DialogTitle,
-} from "@/shared/ui/dialog"
+} from "./dialog"
 import { X } from 'lucide-react';
 
 interface ModalProps {

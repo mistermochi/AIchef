@@ -1,9 +1,6 @@
 import React, { useState } from 'react';
 import { User as UserIcon, LogOut, AlertTriangle, CheckCircle, Edit2, Check, X, RefreshCw } from 'lucide-react';
-import { Input } from "@/shared/ui/input";
-import { Button } from "@/shared/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/shared/ui/card";
-import { Badge } from "@/shared/ui/badge";
+import { Input, Button, Card, CardContent, CardHeader, CardTitle, Badge } from "@/shared/ui";
 import { useAuthContext } from '../../../entities/user/model/AuthContext';
 
 /**
