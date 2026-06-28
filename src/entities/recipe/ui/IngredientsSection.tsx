@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import { ShoppingBasket, Scale, ArrowRightLeft } from 'lucide-react';
 import { SectionCard, IngredientInput, IngredientScaler, Badge, EditableList } from '../../../shared/ui';
-import { formatQty } from '../../../shared/lib/helpers';
+import { formatQty } from '@/shared/lib/format';
 import { useRecipeSessionContext } from '../model/RecipeSessionContext';
 import { Ingredient } from '../model/types';
 
