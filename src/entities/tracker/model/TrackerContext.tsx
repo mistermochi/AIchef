@@ -3,6 +3,7 @@ import React, { createContext, useContext, useState, useEffect, useMemo, useCall
 import { collection, onSnapshot, query, orderBy, limit, doc, setDoc, addDoc, writeBatch, deleteDoc, getDocs } from 'firebase/firestore';
 import { trackerDb, CHEF_APP_ID } from '../../../shared/api/firebase';
 import { Product, Purchase } from './types';
+import { toDate } from '../../../shared/lib/date';
 import { useAuthContext } from '../../../entities/user/model/AuthContext';
 import { useUIContext } from '../../../app/providers/UIContext';
 
@@ -127,10 +128,7 @@ export const TrackerProvider: React.FC<{ children: React.ReactNode }> = ({ child
       (s) => {
         const data = s.docs.map(d => {
           const raw = d.data();
-          let dateObj = new Date();
-          // Defensive date parsing
-          if (raw.date?.toDate) dateObj = raw.date.toDate();
-          else if (raw.date) dateObj = new Date(raw.date);
+          const dateObj = toDate(raw.date);
 
           return { 
               id: d.id, 
