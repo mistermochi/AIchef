@@ -3,6 +3,7 @@ module.exports = {
   testEnvironment: 'jest-environment-jsdom',
   setupFilesAfterEnv: ['<rootDir>/jest.setup.ts'],
   moduleNameMapper: {
+    '^@/(.*)$': '<rootDir>/src/$1',
     // Handle CSS imports (if any)
     '\\.(css|less|scss|sass)$': 'identity-obj-proxy',
     // Handle asset imports

@@ -1,12 +1,12 @@
 
 import React, { useState } from 'react';
 import { Play, CheckCircle2, XCircle, Terminal, RotateCcw } from 'lucide-react';
-import { PageLayout, ViewHeader, SectionCard, Button } from '../../../shared/ui';
-import { formatQty } from '../../../shared/lib/helpers';
-import { TestResult } from '../../../shared/lib/testRunner';
-import { runMathTests, runParserTests, runShoppingTests } from '../../../tests/unitTests';
-import { runCartIntegration } from '../../../tests/integrationTests';
-import { useCartContext } from '../../../features/shopping-cart/model/CartContext';
+import { PageLayout, ViewHeader, SectionCard, Button } from '@/shared/ui';
+import { formatQty } from '@/shared/lib/format';
+import { TestResult } from '@/shared/lib/testRunner';
+import { runMathTests, runParserTests, runShoppingTests } from '@/tests/unitTests';
+import { runCartIntegration } from '@/tests/integrationTests';
+import { useCartContext } from '@/features/shopping-cart/model/CartContext';
 
 export const DiagnosticsPage: React.FC = () => {
   const [results, setResults] = useState<{ suite: string; data: TestResult[] }[]>([]);

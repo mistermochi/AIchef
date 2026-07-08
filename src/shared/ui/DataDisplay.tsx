@@ -1,9 +1,9 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import { Check, Trash2, Plus } from 'lucide-react';
-import { useHaptics } from '../lib/hooks/useHaptics';
+import { useHaptics } from '@/shared/lib/hooks/useHaptics';
 import { cn } from "@/shared/lib/utils";
-import { formatQty } from '../lib/helpers';
+import { formatQty } from '@/shared/lib/format';
 
 // --- TYPEWRITER ---
 export const Typewriter: React.FC<{ text: string; speed?: number; className?: string; animate?: boolean }> = ({ text, speed = 15, className = '', animate = true }) => {
