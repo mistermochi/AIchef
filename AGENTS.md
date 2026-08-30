@@ -17,16 +17,16 @@ ChefAI strictly follows a separation of concerns between UI and Logic.
 - Describe the **purpose**, **parameters**, **return values**, and **interactions** with other components.
 - Use `{@link ...}` to reference related components or hooks.
 
-## 3. Working with Gemini AI
+## 3. Working with AI Services
 
-- Use the `geminiService.ts` for all AI interactions.
+- Use the `AIService` abstraction via `getAIService` factory for all AI interactions.
 - Respect the existing error handling patterns for AI status (healthy, quota_error, auth_error, etc.) using `mapAIError`.
-- When adding new AI features, define the response schema in `constants/schemas.ts` and the prompt in `constants/prompts.ts`.
-- **AI Quota Management:** Always use low-cost methods (like `countTokens`) for health checks. Avoid triggering full inference for connectivity tests.
+- When adding new AI features, define the response schema in `src/shared/config/jsonschemas.ts` and the prompt in `src/shared/config/prompts.ts`.
+- **AI Connectivity Tests:** Use lightweight endpoints (like `client.models.list()` for Mistral) for health checks. Avoid triggering full chat completions for connectivity tests.
 
 ## 4. UI Development
 
-- Use the atomic UI system in `components/UI.tsx`.
+- Use the atomic UI system in `src/shared/ui/index.tsx`.
 - Follow the Tailwind CSS naming conventions.
 - Support Dark Mode using the `dark:` prefix.
 - Use `useHaptics` for button clicks and significant UI actions.
@@ -48,7 +48,7 @@ ChefAI strictly follows a separation of concerns between UI and Logic.
 ## 7. Development Workflow & Safety
 
 1.  **Analyze**: Understand if a change affects a View, a Controller, or a Context.
-2.  **Verification**: Always run `npm run validate` (or `tsc --noEmit`) to ensure type safety.
+2.  **Verification**: Always run `npm run typecheck` (or `tsc --noEmit`) to ensure type safety.
 3.  **No Side Effects:** Do **NOT** commit lockfiles (`package-lock.json`), build artifacts (`dist/`), or environment files (`.env`) unless explicitly requested.
 4.  **Testing**: Add unit tests in `tests/unitTests.ts` for new utility functions. Use the in-app `TestDashboardView` to verify integration logic.
 5.  **Types:** Ensure `tsconfig.json` includes `"types": ["vite/client"]` for proper `import.meta.env` support.
