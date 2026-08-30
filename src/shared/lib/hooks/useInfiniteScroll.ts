@@ -28,9 +28,23 @@ export function useInfiniteScroll(items: any[], pageSize: number = 20, onLoadMor
     displayLimitRef.current = displayLimit;
   });
 
-  // Reset display limit when the underlying items change (e.g. search, new data)
+  // Keep previous items reference to distinguish between data appending (pagination) vs replacing (filter/search)
+  const prevItemsRef = useRef(items);
+
   useEffect(() => {
-    setDisplayLimit(pageSize);
+    const prevItems = prevItemsRef.current;
+    prevItemsRef.current = items;
+
+    // If items increased and the existing items were appended to (e.g. remote page load),
+    // expand displayLimit so newly loaded items become visible immediately.
+    const isAppended = prevItems.length > 0 && items.length > prevItems.length && prevItems.every((item, idx) => item === items[idx]);
+
+    if (isAppended) {
+      setDisplayLimit(prev => Math.max(prev + pageSize, items.length));
+    } else if (prevItems !== items) {
+      // If items changed completely or shrank (e.g. search query or reset), reset displayLimit
+      setDisplayLimit(pageSize);
+    }
   }, [items, pageSize]);
 
   useEffect(() => {
@@ -43,7 +57,6 @@ export function useInfiniteScroll(items: any[], pageSize: number = 20, onLoadMor
             setDisplayLimit(prev => Math.min(prev + pageSize, itemsLengthRef.current));
           } else if (onLoadMoreRef.current) {
             // We've reached the end of local items, trigger remote load
-            // Call side-effect OUTSIDE of state updater
             onLoadMoreRef.current();
           }
         }
