@@ -1,6 +1,5 @@
 
 export * from './button';
-export { ConfirmButton } from './button';
 export * from './Surface';
 export * from './Headers';
 export * from './input';
@@ -11,7 +10,6 @@ export type { EmptyStateProps } from './DataDisplay';
 export * from './Cards';
 export { Card, CardHeader, CardTitle, CardDescription, CardFooter, CardContent } from './card';
 export * from './dialog';
-export * from './sheet';
 export * from './scroll-area';
 export * from './tabs';
 export * from './dropdown-menu';
