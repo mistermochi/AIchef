@@ -1,10 +1,6 @@
 import React, { useEffect, useCallback } from 'react';
 import { Database, AlertTriangle, CheckCircle, Key, RefreshCw, ExternalLink, Trash2 } from 'lucide-react';
-import { Badge } from "@/shared/ui/badge";
-import { Button } from "@/shared/ui/button";
-import { Input } from "@/shared/ui/input";
-import { Card, CardContent, CardHeader, CardTitle } from "@/shared/ui/card";
-import { ConfirmButton } from '../../../shared/ui';
+import { Badge, Button, Input, Card, CardContent, CardHeader, CardTitle, ConfirmButton } from "@/shared/ui";
 import { useAuthContext } from '../../../entities/user/model/AuthContext';
 
 /**

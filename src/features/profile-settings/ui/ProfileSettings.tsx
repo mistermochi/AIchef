@@ -1,8 +1,8 @@
 
 import React from 'react';
 import { ChefHat, Utensils, BrainCircuit } from 'lucide-react';
-import { Input, Badge, Textarea, Label } from '@/shared/ui';
-import { Card, CardHeader, CardTitle, CardContent } from '@/shared/ui/card';
+import { Input, Badge, Textarea, Label } from "@/shared/ui";
+import { Card, CardHeader, CardTitle, CardContent } from "@/shared/ui";
 import { useAuthContext } from '@/entities/user/model/AuthContext';
 import { DIETARY_LIST, APPLIANCE_LIST } from '@/shared/config/app';
 import { cn } from '@/shared/lib/utils';

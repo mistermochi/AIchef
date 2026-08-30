@@ -1,8 +1,8 @@
 
 import React, { useRef } from 'react';
 import { HardDrive, RefreshCw, Wand2, FileJson, Download, Upload, FileSpreadsheet, Database, ArrowRight } from 'lucide-react';
-import { Button, Label } from '@/shared/ui';
-import { Card, CardHeader, CardTitle, CardContent, CardDescription } from '@/shared/ui/card';
+import { Button, Label } from "@/shared/ui";
+import { Card, CardHeader, CardTitle, CardContent, CardDescription } from "@/shared/ui";
 import { useBackupRestore } from '@/features/data-management/model/useBackupRestore';
 import { useDataMigration } from '@/features/data-migration/model/useDataMigration';
 import { useAuthContext } from '@/entities/user/model/AuthContext';
