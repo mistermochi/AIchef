@@ -77,7 +77,7 @@ export interface OnlineDeal {
   imageUrl: string;
 }
 
-export type View = 'home' | 'cookbook' | 'profile' | 'shopping' | 'genie' | 'tracker' | 'test' | 'plan';
+export type View = 'cookbook' | 'profile' | 'shopping' | 'genie' | 'tracker' | 'test' | 'plan';
 
 // --- User Profile ---
 
@@ -93,7 +93,7 @@ export interface UserProfile {
   currency: string;
   customInstructions: string;
   aiEnabled: boolean;
-  aiProvider: 'gemini' | 'mistral' | 'openrouter';
+  aiProvider: 'mistral' | 'openrouter';
 }
 
 export const DEFAULT_PROFILE: UserProfile = {
