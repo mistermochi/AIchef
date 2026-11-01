@@ -1,8 +1,7 @@
 
 import React, { useState } from 'react';
 import { History, LayoutGrid, Trash2, Save, Sparkles, TrendingDown, Calendar, Search, ExternalLink, AlertTriangle, Camera, Plus, BookOpen } from 'lucide-react';
-import { PageLayout, ViewHeader, Button, ActionBar, HeaderAction, HeaderActionSeparator, Modal, ModalHeader, ModalContent, Badge, SectionCard, BaseCard, ConfirmButton } from '../../../shared/ui';
-import { GlobalFAB } from '../../../shared/ui/layout/GlobalFAB';
+import { PageLayout, ViewHeader, Button, ActionBar, HeaderAction, HeaderActionSeparator, Modal, ModalHeader, ModalContent, Badge, SectionCard, BaseCard, ConfirmButton, GlobalFAB } from '../../../shared/ui';
 import { PriceEntryForm } from '../../../features/tracker/ui/PriceEntryForm';
 import { PriceHistoryList } from '../../../features/tracker/ui/PriceHistoryList';
 import { PriceCatalogList } from '../../../features/tracker/ui/PriceCatalogList';
@@ -27,7 +26,7 @@ import { Recipe } from '../../../shared/model/types';
  * - Product Catalog: Aggregated view of best prices per product.
  * - Purchase History: Chronological list of all recorded purchases.
  * - Detail Modal: Shows price trends, related recipes, and AI-driven online deal comparisons.
- * - Receipt Scanning: Integrated with Gemini AI for OCR-based data entry.
+ * - Receipt Scanning: Integrated with AI for OCR-based data entry.
  */
 export const TrackerPage: React.FC = () => {
   const { state, actions, refs, computed } = useTracker();
