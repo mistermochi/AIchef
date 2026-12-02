@@ -9,7 +9,6 @@
 - [x] **Offline Support:** Enhance PWA capabilities by implementing more robust caching strategies for recipe images.
 - [x] **Code Splitting:** Use React.lazy for view-level code splitting to improve initial load time.
 - [x] **Refactoring:** `useRecipeAI` and `useChefAI` (if it becomes used) could be merged or better organized if they overlap.
-- [x] **Cleanup:** Remove or properly deprecate the empty/0-byte component files in the root `components/` directory (e.g., `Navigation.tsx`, `RecipeModal.tsx`) to avoid confusion with the active versions in subdirectories.
 
 ## 🧪 Testing Roadmap
 
