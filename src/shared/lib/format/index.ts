@@ -6,3 +6,10 @@
  */
 export const fmtCurrency = (num: number) =>
   new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(num);
+
+/**
+ * Standardizes a number to at most 2 decimal places.
+ * @param {number} num - The number to format.
+ * @returns {number} The formatted number.
+ */
+export const formatQty = (num: number) => Number(num.toFixed(2));

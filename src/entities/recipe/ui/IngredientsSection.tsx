@@ -1,10 +1,10 @@
 
 import React, { useState } from 'react';
 import { ShoppingBasket, Scale, ArrowRightLeft } from 'lucide-react';
-import { SectionCard, IngredientInput, IngredientScaler, Badge, EditableList } from '../../../shared/ui';
-import { formatQty } from '../../../shared/lib/helpers';
-import { useRecipeSessionContext } from '../model/RecipeSessionContext';
-import { Ingredient } from '../model/types';
+import { SectionCard, IngredientInput, IngredientScaler, Badge, EditableList } from '@/shared/ui';
+import { formatQty } from '@/shared/lib/format';
+import { useRecipeSessionContext } from '@/entities/recipe/model/RecipeSessionContext';
+import { Ingredient } from '@/entities/recipe/model/types';
 
 export const IngredientsSection: React.FC = () => {
   const { recipe, setRecipe, isEditing, scalingFactor, setScalingFactor } = useRecipeSessionContext();
