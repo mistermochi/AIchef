@@ -1,8 +1,7 @@
 
 import React from 'react';
 import { Settings2, Download, Bot, Moon, Sun, Smartphone, Eye } from 'lucide-react';
-import { Button, Switch, Label } from '@/shared/ui';
-import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/shared/ui/card';
+import { Button, Switch, Label, Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/shared/ui';
 import { useAuthContext } from '@/entities/user/model/AuthContext';
 import { useUIContext } from '@/app/providers/UIContext';
 import { usePWA } from '@/shared/lib/hooks/usePWA';
